@@ -1,6 +1,6 @@
 # Reconcile, Stop, and Cross-Model Escalation
 
-These three disciplines turn a single-pass review into a reconciled, bounded, optionally cross-checked one. They are additive to sim-review's multi-angle output — apply them when an artifact warrants more than one shot.
+These three disciplines turn a single-pass review into a reconciled, bounded, optionally cross-checked one. They are additive to review-me's multi-angle output — apply them when an artifact warrants more than one shot.
 
 ---
 

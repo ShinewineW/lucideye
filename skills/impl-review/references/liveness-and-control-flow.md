@@ -1,4 +1,4 @@
-# Liveness & Control Flow Patterns
+# Liveness and Control-Flow Patterns
 
 STRIDE covers security threats from external actors but misses a class of self-inflicted failures: systems that freeze, spin, or starve themselves through internal control flow defects. These are not security vulnerabilities — they are **availability killers** that make the system unresponsive.
 

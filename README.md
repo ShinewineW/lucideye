@@ -4,10 +4,10 @@ LucidEye casts a second, clearer gaze over technical work. It is a Claude Code
 plugin for adversarial artifact review and evidence-based specification review,
 packaging two complementary skills:
 
-- `spec-review` audits technical specifications and design documents before
+- `impl-review` audits technical specifications and design documents before
   implementation, including project alignment, security, liveness, and
   implementation-readiness checks.
-- `sim-review` reviews specs, plans, ADRs, and implementations from multiple
+- `review-me` reviews specs, plans, ADRs, and implementations from multiple
   adversarial angles and returns a clear verdict.
 
 The plugin contains prompt-based skills only. It installs no hooks, MCP
@@ -33,14 +33,14 @@ Install the plugin:
 Invoke either skill directly:
 
 ```text
-/lucideye:spec-review path/to/spec.md
-/lucideye:sim-review path/to/artifact.md
+/lucideye:impl-review path/to/spec.md
+/lucideye:review-me path/to/artifact.md
 ```
 
 Claude may also select a skill automatically when the request matches its
 description.
 
-`sim-review` includes an optional cross-model escalation workflow that can call
+`review-me` includes an optional cross-model escalation workflow that can call
 the locally installed Codex CLI. The skill requires explicit authorization
 before every external CLI invocation and continues without it when escalation
 is declined.

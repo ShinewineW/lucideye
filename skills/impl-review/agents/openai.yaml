@@ -1,0 +1,7 @@
+interface:
+  display_name: "Impl Review"
+  short_description: "Review specs before implementation"
+  default_prompt: "Use $impl-review to audit the current specification before implementation."
+
+policy:
+  allow_implicit_invocation: false

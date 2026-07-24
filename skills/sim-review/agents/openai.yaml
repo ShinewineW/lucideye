@@ -1,7 +1,0 @@
-interface:
-  display_name: "Sim Review"
-  short_description: "Help with Sim Review tasks"
-  default_prompt: "Use $sim-review to apply this workflow to the current task."
-
-policy:
-  allow_implicit_invocation: false

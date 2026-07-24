@@ -1,5 +1,5 @@
 ---
-name: sim-review
+name: review-me
 description: Multi-angle adversarial review of any artifact (spec, plan, ADR, or implementation). Use when the user wants a review, approval check, sign-off, or readiness assessment.
 ---
 

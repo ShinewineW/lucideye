@@ -1,0 +1,7 @@
+interface:
+  display_name: "Review Me"
+  short_description: "Adversarial review from multiple angles"
+  default_prompt: "Use $review-me to apply an adversarial review to the current artifact."
+
+policy:
+  allow_implicit_invocation: false

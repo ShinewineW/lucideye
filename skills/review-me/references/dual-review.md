@@ -1,4 +1,4 @@
-# Independent Dual Review
+# Independent Dual-Review Framework
 
 Multi-agent adversarial verification framework with independent reviewers and a bounded convergence loop.
 

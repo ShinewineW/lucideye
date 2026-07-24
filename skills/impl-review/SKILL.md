@@ -1,5 +1,5 @@
 ---
-name: spec-review
+name: impl-review
 description: 'Use when a spec or design document exists and needs quality/security review before implementation. Triggers on: ''review spec'', ''audit spec'', ''check spec'', ''spec review'', ''design review'', ''审查spec'', ''审阅设计文档'', ''检查设计''. Also use proactively after brainstorming generates a spec, before writing-plans, or when a spec was just created and hasn''t been reviewed.'
 ---
 
@@ -399,7 +399,7 @@ Classify each finding by severity:
 Present findings as:
 
 ```markdown
-## Spec Review: [Spec Name]
+## Implementation Readiness Review: [Spec Name]
 
 **Review depth:** Light | Standard | Full
 **Spec path:** [path]
