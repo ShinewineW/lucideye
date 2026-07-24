@@ -76,3 +76,8 @@ be used across both environments.
 ## License
 
 MIT
+
+## Privacy
+
+LucidEye and its author do not collect, store, track, sell, or receive user
+data. See the [Privacy Policy](PRIVACY.md) for details.
