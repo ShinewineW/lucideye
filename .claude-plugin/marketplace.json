@@ -1,0 +1,22 @@
+{
+  "name": "shinewine-plugins",
+  "owner": {
+    "name": "ShinewineW"
+  },
+  "description": "Focused engineering workflow plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "lucideye",
+      "source": "./",
+      "description": "Adversarial artifact review and evidence-based specification review workflows.",
+      "category": "development",
+      "tags": [
+        "review",
+        "specification",
+        "security",
+        "quality"
+      ],
+      "strict": true
+    }
+  ]
+}

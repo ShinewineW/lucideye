@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "lucideye",
+  "displayName": "LucidEye",
+  "version": "0.1.0",
+  "description": "Adversarial artifact review and evidence-based specification review workflows for Claude Code.",
+  "author": {
+    "name": "ShinewineW",
+    "url": "https://github.com/ShinewineW"
+  },
+  "homepage": "https://github.com/ShinewineW/lucideye",
+  "repository": "https://github.com/ShinewineW/lucideye",
+  "license": "MIT",
+  "keywords": [
+    "review",
+    "spec-review",
+    "adversarial-review",
+    "security",
+    "quality"
+  ]
+}
